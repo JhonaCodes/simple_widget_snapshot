@@ -24,7 +24,9 @@ class WidgetSnapshot {
   /// - pixelRatio: The pixel ratio for the image capture.
   /// - delay: Duration to wait before capturing, allowing widget to fully render.
   ///
+  /// ```dart
   /// Returns a Future<ui.Image?> representing the captured image.
+  /// ```
   static Future<ui.Image?> _captureWidget(
     GlobalKey key, {
     required double pixelRatio,
@@ -60,7 +62,10 @@ class WidgetSnapshot {
   /// - pixelRatio: The pixel ratio for the image capture (default: 1.0).
   /// - delay: Duration to wait before capturing (default: 20 milliseconds).
   ///
+  /// ```dart
   /// Returns a Future<SnapshotResult> containing different image representations.
+  /// ```
+  ///
   static Future<SnapshotResult> capture(
     GlobalKey key, {
     double pixelRatio = 1.0,

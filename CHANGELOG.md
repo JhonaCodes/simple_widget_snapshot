@@ -1,6 +1,10 @@
 # Changelog
 
 ## 2.0.1
+* Clean libs.
+* Format
+
+## 2.0.1
 * Update `intl` to latest version.
 
 ## 2.0.0
