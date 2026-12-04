@@ -1,4 +1,4 @@
-library simple_widget_snapshot;
+library;
 
 import 'dart:typed_data';
 
