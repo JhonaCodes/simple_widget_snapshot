@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.1.0
+* Flutter 3.50: the library imports `package:flutter/widgets.dart` instead of the deprecated `package:flutter/material.dart`; it no longer depends on Material.
+* Requires Dart `^3.14.0` and Flutter `>=3.50.0`. Older toolchains keep resolving 2.0.2.
+* `flutter_lints ^6.0.0`; `material_ui` only for the example. Applied `dart fix` and the current `dart format` style.
+
 ## 2.0.2
 * Clean libs.
 * Format

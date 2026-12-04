@@ -2,8 +2,9 @@ import 'dart:developer';
 
 import 'package:flutter/foundation.dart';
 
-import 'package:flutter/material.dart';
+import 'package:flutter/widgets.dart';
 import 'package:flutter/rendering.dart';
+
 import 'dart:ui' as ui;
 
 import 'package:intl/intl.dart';
@@ -71,8 +72,11 @@ class WidgetSnapshot {
     double pixelRatio = 1.0,
     Duration delay = const Duration(milliseconds: 20),
   }) async {
-    ui.Image? image =
-        await _captureWidget(key, pixelRatio: pixelRatio, delay: delay);
+    ui.Image? image = await _captureWidget(
+      key,
+      pixelRatio: pixelRatio,
+      delay: delay,
+    );
 
     if (image != null) {
       _byteData = await image.toByteData(format: ui.ImageByteFormat.png);
@@ -91,10 +95,11 @@ class WidgetSnapshot {
     }
 
     return SnapshotResult(
-        byteData: _byteData,
-        uint8list: _uint8list,
-        imageFromMemory: _imageMemory,
-        bytesImage: _bytes);
+      byteData: _byteData,
+      uint8list: _uint8list,
+      imageFromMemory: _imageMemory,
+      bytesImage: _bytes,
+    );
   }
 }
 
@@ -104,6 +109,10 @@ class SnapshotResult {
   final Uint8List? uint8list;
   final int? bytesImage;
   final Image? imageFromMemory;
-  SnapshotResult(
-      {this.byteData, this.uint8list, this.imageFromMemory, this.bytesImage});
+  SnapshotResult({
+    this.byteData,
+    this.uint8list,
+    this.imageFromMemory,
+    this.bytesImage,
+  });
 }
